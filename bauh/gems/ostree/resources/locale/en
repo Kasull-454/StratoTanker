@@ -1,0 +1,16 @@
+gem.ostree.label=rpm-ostree
+gem.ostree.info=RPM packages layered on the system image with rpm-ostree
+gem.ostree.type.ostree.label=RPM-ostree
+ostree.pending.install=Will be installed at the next reboot
+ostree.pending.uninstall=Will be removed at the next reboot
+ostree.reboot.required=The change will take effect after restarting the system. Restart now?
+ostree.info.name=name
+ostree.info.version=version
+ostree.info.release=release
+ostree.info.arch=architecture
+ostree.info.size=size (bytes)
+ostree.info.license=license
+ostree.info.url=url
+ostree.info.summary=summary
+ostree.info.description=description
+ostree.info.layered=layered

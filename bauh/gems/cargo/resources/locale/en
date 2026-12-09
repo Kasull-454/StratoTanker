@@ -1,0 +1,17 @@
+gem.cargo.label=Cargo
+gem.cargo.info=Rust programs published on crates.io and installed with 'cargo install' (they are compiled on install)
+gem.cargo.type.cargo.label=Cargo
+cargo.compiling=Compiling {} (it may take several minutes)
+cargo.install.no_linker=Rust needs a C linker to compile the program, but none was found. On an image-based system, install 'gcc' in a toolbox/distrobox or layer it with rpm-ostree.
+cargo.source.registry=crates.io
+cargo.source.git=git repository
+cargo.source.path=local folder
+cargo.info.name=name
+cargo.info.description=description
+cargo.info.version=version
+cargo.info.latest_version=latest version
+cargo.info.programs=programs
+cargo.info.homepage=homepage
+cargo.info.repository=repository
+cargo.info.downloads=downloads
+cargo.info.source=source

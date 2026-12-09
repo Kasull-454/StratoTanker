@@ -1,0 +1,10 @@
+name=Plasma
+name[it]=Plasma
+name[pt]=Plasma
+name[es]=Plasma
+description=Follows the KDE Plasma color scheme (it changes along with the system colors)
+description[it]=Segue lo schema di colori di KDE Plasma (cambia insieme ai colori di sistema)
+description[pt]=Segue o esquema de cores do KDE Plasma (muda junto com as cores do sistema)
+description[es]=Sigue el esquema de colores de KDE Plasma (cambia junto con los colores del sistema)
+version=1.0
+root_theme=default

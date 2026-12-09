@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Moissanite icon - aereo cisterna</title>
+  <defs>
+    <linearGradient id="gem" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#8a96b0"/>
+      <stop offset="0.5" stop-color="#5e6a84"/>
+      <stop offset="1" stop-color="#434c5e"/>
+    </linearGradient>
+    <!-- accento Chiyuki per il simbolo -->
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="200" y1="200" x2="824" y2="824">
+      <stop offset="0" stop-color="#ebb5ed"/>
+      <stop offset="1" stop-color="#b15d96"/>
+    </linearGradient>
+    <!-- effetto scavato: ombra interna in alto a sinistra -->
+    <filter id="engrave" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feOffset in="SourceAlpha" dx="5" dy="9" result="off"/>
+      <feGaussianBlur in="off" stdDeviation="4" result="blur"/>
+      <feComposite in="SourceAlpha" in2="blur" operator="out" result="rim"/>
+      <feFlood flood-color="#48204e" flood-opacity="0.9"/>
+      <feComposite in2="rim" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="shadow"/></feMerge>
+    </filter>
+
+    <!-- ===== SIMBOLO =====
+         Disegnalo qui dentro, SENZA attributi fill/stroke: li applicano i due <use> sotto.
+         Disegnalo nel quadrato 360..664 con tratti da 64 px arrotondati: il gruppo viene
+         ingrandito del 150% intorno al centro 512,513, quindi nell'icona finisce in 284..740
+         con tratti da 96 px.
+         Per un simbolo pieno invece che a tratti, nei due <use> metti fill="..." e stroke="none". -->
+    <!-- KC-135 stilizzato, vista in pianta, inclinato a 45° -->
+    <g id="glyph">
+      <path d="M824.5 199.5 L825.6 208.2 L824.8 215.0 L823.6 221.3 L822.1 227.3 L820.4 233.1 L818.4 238.7 L816.4 244.2 L814.1 249.5 L811.8 254.7 L809.3 259.7 L806.6 264.6 L803.9 269.4 L801.0 274.0 L797.9 278.5 L794.8 282.9 L791.5 287.1 L788.0 291.2 L784.5 295.2 L780.8 299.0 L777.0 302.8 L773.2 306.5 L769.5 310.3 L765.7 314.1 L761.9 317.9 L758.1 321.6 L754.4 325.4 L750.6 329.2 L746.8 332.9 L743.1 336.7 L739.3 340.5 L735.5 344.2 L731.8 348.0 L728.0 351.8 L724.2 355.5 L720.5 359.3 L716.7 363.1 L712.9 366.8 L709.2 370.7 L705.7 374.7 L702.3 378.8 L699.0 383.0 L695.8 387.4 L692.6 391.8 L689.6 396.2 L686.5 400.7 L683.5 405.3 L680.5 409.8 L677.5 414.3 L674.5 418.8 L671.4 423.3 L668.3 427.7 L665.1 432.0 L661.8 436.3 L658.4 440.4 L654.8 444.4 L651.1 448.2 L647.4 452.0 L643.6 455.8 L639.8 459.5 L636.1 463.3 L632.3 467.1 L628.5 470.8 L624.8 474.6 L621.0 478.4 L617.2 482.1 L613.4 485.9 L609.7 489.7 L605.9 493.4 L602.1 497.2 L598.4 501.0 L594.6 504.8 L590.8 508.5 L587.1 512.3 L583.3 516.1 L579.5 519.8 L575.8 523.6 L572.0 527.3 L568.1 531.0 L564.1 534.5 L560.1 538.0 L556.0 541.5 L551.8 544.9 L547.6 548.2 L543.4 551.5 L539.1 554.8 L534.9 558.0 L530.5 561.3 L526.2 564.5 L521.9 567.7 L517.6 570.9 L513.2 574.1 L508.9 577.3 L504.6 580.6 L500.4 583.8 L496.1 587.1 L491.9 590.5 L487.8 593.9 L483.7 597.3 L479.7 600.8 L475.7 604.4 L471.8 608.0 L468.0 611.8 L464.0 615.3 L460.1 618.9 L456.1 622.5 L452.2 626.1 L448.1 629.5 L444.0 633.0 L439.9 636.4 L435.8 639.9 L431.7 643.3 L427.6 646.8 L423.5 650.2 L419.4 653.6 L415.4 657.1 L411.3 660.5 L407.2 664.0 L403.1 667.4 L399.0 670.9 L394.9 674.3 L390.0 677.0 L385.2 679.7 L380.3 682.4 L375.5 685.0 L370.6 687.7 L365.8 690.4 L360.9 693.1 L356.0 695.8 L351.2 698.4 L344.6 699.4 L338.0 700.3 L335.4 700.7 L323.3 688.6 L323.7 686.0 L324.6 679.4 L325.6 672.8 L328.2 668.0 L330.9 663.1 L333.6 658.2 L336.3 653.4 L339.0 648.5 L341.6 643.7 L344.3 638.8 L347.0 634.0 L349.7 629.1 L353.1 625.0 L356.6 620.9 L360.0 616.8 L363.5 612.7 L366.9 608.6 L370.4 604.6 L373.8 600.5 L377.2 596.4 L380.7 592.3 L384.1 588.2 L387.6 584.1 L391.0 580.0 L394.5 575.9 L397.9 571.8 L401.5 567.9 L405.1 563.9 L408.7 560.0 L412.2 556.0 L416.0 552.2 L419.6 548.3 L423.2 544.3 L426.7 540.3 L430.1 536.2 L433.5 532.1 L436.9 527.9 L440.2 523.6 L443.4 519.4 L446.7 515.1 L449.9 510.8 L453.1 506.4 L456.3 502.1 L459.5 497.8 L462.7 493.5 L466.0 489.1 L469.2 484.9 L472.5 480.6 L475.8 476.4 L479.1 472.2 L482.5 468.0 L486.0 463.9 L489.5 459.9 L493.0 455.9 L496.7 452.0 L500.4 448.2 L504.2 444.5 L507.9 440.7 L511.7 436.9 L515.5 433.2 L519.2 429.4 L523.0 425.6 L526.8 421.9 L530.6 418.1 L534.3 414.3 L538.1 410.6 L541.9 406.8 L545.6 403.0 L549.4 399.2 L553.2 395.5 L556.9 391.7 L560.7 387.9 L564.5 384.2 L568.2 380.4 L572.0 376.6 L575.8 372.9 L579.6 369.2 L583.6 365.6 L587.7 362.2 L592.0 358.9 L596.3 355.7 L600.7 352.6 L605.2 349.5 L609.7 346.5 L614.2 343.5 L618.7 340.5 L623.3 337.5 L627.8 334.4 L632.2 331.4 L636.6 328.2 L641.0 325.0 L645.2 321.7 L649.3 318.3 L653.3 314.8 L657.2 311.1 L660.9 307.3 L664.7 303.5 L668.5 299.8 L672.2 296.0 L676.0 292.2 L679.8 288.5 L683.5 284.7 L687.3 280.9 L691.1 277.2 L694.8 273.4 L698.6 269.6 L702.4 265.9 L706.1 262.1 L709.9 258.3 L713.7 254.5 L717.5 250.8 L721.2 247.0 L725.0 243.2 L728.8 239.5 L732.8 236.0 L736.9 232.5 L741.1 229.2 L745.5 226.1 L750.0 223.0 L754.6 220.1 L759.4 217.4 L764.3 214.7 L769.3 212.2 L774.5 209.9 L779.8 207.6 L785.3 205.6 L790.9 203.6 L796.7 201.9 L802.7 200.4 L809.0 199.2 L815.8 198.4 L824.5 199.5 Z"/>
+      <path d="M641.3 412.8 L714.8 850.3 L713.3 860.9 L692.2 882.0 L680.1 882.0 L540.3 513.8 L510.2 483.7 L142.0 343.9 L142.0 331.8 L163.1 310.7 L173.7 309.2 L611.2 382.7 Z"/>
+      <path d="M689.5 507.9 L695.8 503.4 L703.2 501.6 L710.4 502.8 L716.4 506.6 L720.2 512.6 L721.3 519.8 L719.5 527.1 L715.1 533.5 L651.6 592.5 L630.5 571.4 Z"/>
+      <path d="M516.1 334.5 L520.6 328.2 L522.4 320.8 L521.2 313.6 L517.4 307.6 L511.4 303.8 L504.2 302.7 L496.9 304.5 L490.5 308.9 L431.5 372.4 L452.6 393.5 Z"/>
+      <path d="M714.2 659.4 L720.2 655.3 L727.2 653.6 L733.9 654.6 L739.6 658.2 L743.2 663.9 L744.2 670.6 L742.5 677.6 L738.4 683.6 L680.0 737.4 L660.4 717.8 Z"/>
+      <path d="M364.6 309.8 L368.7 303.8 L370.4 296.8 L369.4 290.1 L365.8 284.4 L360.1 280.8 L353.4 279.8 L346.4 281.5 L340.4 285.6 L286.6 344.0 L306.2 363.6 Z"/>
+      <path d="M418.3 632.9 L436.4 780.5 L422.8 800.1 L365.5 685.6 L338.4 658.5 L223.9 601.2 L243.5 587.6 L391.1 605.7 Z"/>
+      <path d="M341.4 673.6 L350.4 682.6 L246.4 786.6 L235.9 788.1 L237.4 777.6 Z"/>
+      <path d="M288.6 741.4 L300.7 789.6 L294.7 798.7 L273.6 756.5 L267.5 750.4 L225.3 729.3 L234.4 723.3 L282.6 735.4 Z"/>
+    </g>
+  </defs>
+
+  <!-- ===== GEMMA (radiant cut quadrato, palette Chiyuki) — non modificare ===== -->
+  <polygon points="244,120 780,120 904,244 904,780 780,904 244,904 120,780 120,244" fill="url(#gem)"/>
+  <g>
+    <polygon points="300,200 724,200 512,120" fill="#ebb5ed" opacity="0.50"/>
+    <polygon points="512,120 780,120 724,200" fill="#ebb5ed" opacity="0.62"/>
+    <polygon points="780,120 842,182 724,200" fill="#2e3440" opacity="0.20"/>
+    <polygon points="362,292 662,292 512,200" fill="#ebb5ed" opacity="0.50"/>
+    <polygon points="512,200 724,200 662,292" fill="#ebb5ed" opacity="0.62"/>
+    <polygon points="724,200 774,250 662,292" fill="#2e3440" opacity="0.20"/>
+    <polygon points="724,200 824,300 842,182" fill="#ebb5ed" opacity="0.17"/>
+    <polygon points="842,182 904,244 824,300" fill="#ebb5ed" opacity="0.39"/>
+    <polygon points="904,244 904,512 824,300" fill="#2e3440" opacity="0.39"/>
+    <polygon points="662,292 732,362 774,250" fill="#ebb5ed" opacity="0.17"/>
+    <polygon points="774,250 824,300 732,362" fill="#ebb5ed" opacity="0.39"/>
+    <polygon points="824,300 824,512 732,362" fill="#2e3440" opacity="0.39"/>
+    <polygon points="824,300 824,724 904,512" fill="#2e3440" opacity="0.32"/>
+    <polygon points="904,512 904,780 824,724" fill="#2e3440" opacity="0.21"/>
+    <polygon points="904,780 842,842 824,724" fill="#2e3440" opacity="0.60"/>
+    <polygon points="732,362 732,662 824,512" fill="#2e3440" opacity="0.32"/>
+    <polygon points="824,512 824,724 732,662" fill="#2e3440" opacity="0.21"/>
+    <polygon points="824,724 774,774 732,662" fill="#2e3440" opacity="0.60"/>
+    <polygon points="824,724 724,824 842,842" fill="#2e3440" opacity="0.48"/>
+    <polygon points="842,842 780,904 724,824" fill="#2e3440" opacity="0.26"/>
+    <polygon points="780,904 512,904 724,824" fill="#2e3440" opacity="0.60"/>
+    <polygon points="732,662 662,732 774,774" fill="#2e3440" opacity="0.48"/>
+    <polygon points="774,774 724,824 662,732" fill="#2e3440" opacity="0.26"/>
+    <polygon points="724,824 512,824 662,732" fill="#2e3440" opacity="0.60"/>
+    <polygon points="724,824 300,824 512,904" fill="#2e3440" opacity="0.40"/>
+    <polygon points="512,904 244,904 300,824" fill="#ebb5ed" opacity="0.13"/>
+    <polygon points="244,904 182,842 300,824" fill="#2e3440" opacity="0.40"/>
+    <polygon points="662,732 362,732 512,824" fill="#2e3440" opacity="0.40"/>
+    <polygon points="512,824 300,824 362,732" fill="#ebb5ed" opacity="0.13"/>
+    <polygon points="300,824 250,774 362,732" fill="#2e3440" opacity="0.40"/>
+    <polygon points="300,824 200,724 182,842" fill="#2e3440" opacity="0.14"/>
+    <polygon points="182,842 120,780 200,724" fill="#ebb5ed" opacity="0.36"/>
+    <polygon points="120,780 120,512 200,724" fill="#2e3440" opacity="0.21"/>
+    <polygon points="362,732 292,662 250,774" fill="#2e3440" opacity="0.14"/>
+    <polygon points="250,774 200,724 292,662" fill="#ebb5ed" opacity="0.36"/>
+    <polygon points="200,724 200,512 292,662" fill="#2e3440" opacity="0.21"/>
+    <polygon points="200,724 200,300 120,512" fill="#ebb5ed" opacity="0.40"/>
+    <polygon points="120,512 120,244 200,300" fill="#ebb5ed" opacity="0.75"/>
+    <polygon points="120,244 182,182 200,300" fill="#ebb5ed" opacity="0.31"/>
+    <polygon points="292,662 292,362 200,512" fill="#ebb5ed" opacity="0.40"/>
+    <polygon points="200,512 200,300 292,362" fill="#ebb5ed" opacity="0.75"/>
+    <polygon points="200,300 250,250 292,362" fill="#ebb5ed" opacity="0.31"/>
+    <polygon points="200,300 300,200 182,182" fill="#ebb5ed" opacity="0.59"/>
+    <polygon points="182,182 244,120 300,200" fill="#ebb5ed" opacity="0.75"/>
+    <polygon points="244,120 512,120 300,200" fill="#ebb5ed" opacity="0.31"/>
+    <polygon points="292,362 362,292 250,250" fill="#ebb5ed" opacity="0.59"/>
+    <polygon points="250,250 300,200 362,292" fill="#ebb5ed" opacity="0.75"/>
+    <polygon points="300,200 512,200 362,292" fill="#ebb5ed" opacity="0.31"/>
+  </g>
+  <polygon points="362,292 662,292 732,362 732,662 662,732 362,732 292,662 292,362" fill="#d8dee9" opacity="0.22"/>
+
+  <!-- ===== SIMBOLO SCAVATO — non modificare ===== -->
+  <use href="#glyph" transform="translate(3 5)" fill="#ebb5ed" stroke="none" opacity="0.55"/>
+  <use href="#glyph" filter="url(#engrave)" fill="url(#accent)" stroke="none"/>
+</svg>

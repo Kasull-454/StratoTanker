@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=StratoTanker
+GenericName=Gestore applicazioni
+GenericName[en]=Application manager
+Comment=Installa, aggiorna e rimuovi applicazioni (Flatpak, AppImage, Homebrew, Cargo, KDE Store, ScramJet, rpm-ostree)
+Comment[en]=Install, update and remove applications (Flatpak, AppImage, Homebrew, Cargo, KDE Store, ScramJet, rpm-ostree)
+Exec=stratotanker
+Icon=stratotanker
+Categories=System;PackageManager;
+Keywords=bauh;stratotanker;flatpak;appimage;brew;cargo;rpm-ostree;software;update;
+StartupNotify=true
+StartupWMClass=stratotanker

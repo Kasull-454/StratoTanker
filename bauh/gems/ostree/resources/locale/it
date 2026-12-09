@@ -1,0 +1,16 @@
+gem.ostree.label=rpm-ostree
+gem.ostree.info=Pacchetti RPM aggiunti all'immagine di sistema con rpm-ostree
+gem.ostree.type.ostree.label=RPM-ostree
+ostree.pending.install=Verrà installato al prossimo riavvio
+ostree.pending.uninstall=Verrà rimosso al prossimo riavvio
+ostree.reboot.required=La modifica avrà effetto dopo il riavvio del sistema. Riavviare ora?
+ostree.info.name=nome
+ostree.info.version=versione
+ostree.info.release=release
+ostree.info.arch=architettura
+ostree.info.size=dimensione (byte)
+ostree.info.license=licenza
+ostree.info.url=url
+ostree.info.summary=sommario
+ostree.info.description=descrizione
+ostree.info.layered=aggiunto dall'utente

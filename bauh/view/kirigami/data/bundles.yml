@@ -1,0 +1,82 @@
+# StratoTanker bundles: more programs installed at once, programs with ready-made workarounds, ScramJet bundles.
+#   kind: set (programs together) | workaround (programs with the fixes of the Flatpak 'tweaks') | scramjet
+#   items: gem (flatpak by default), id, name, note (shown next to the program)
+
+bundles:
+  gaming:
+    name: Gaming
+    description: Steam, launcher e strumenti, con MangoHud e gamescope già configurati
+    kind: workaround
+    icon: applications-games
+    items:
+      - {id: com.valvesoftware.Steam, name: Steam, note: "MangoHud, gamescope, cartella dei giochi"}
+      - {id: com.heroicgameslauncher.hgl, name: Heroic Games Launcher, note: "MangoHud, gamescope"}
+      - {id: net.lutris.Lutris, name: Lutris, note: "MangoHud, gamescope"}
+      - {id: com.vysp3r.ProtonPlus, name: ProtonPlus}
+
+  emulation:
+    name: Emulazione
+    description: I principali emulatori, con l'accesso alla cartella delle ROM
+    kind: workaround
+    icon: input-gaming
+    items:
+      - {id: org.libretro.RetroArch, name: RetroArch}
+      - {id: org.DolphinEmu.dolphin-emu, name: Dolphin}
+      - {id: net.pcsx2.PCSX2, name: PCSX2}
+      - {id: org.duckstation.DuckStation, name: DuckStation}
+      - {id: org.ppsspp.PPSSPP, name: PPSSPP}
+
+  streaming:
+    name: Streaming e registrazione
+    description: OBS Studio con il plugin per catturare i giochi Vulkan
+    kind: workaround
+    icon: media-record
+    items:
+      - {id: com.obsproject.Studio, name: OBS Studio, note: "plugin vkcapture"}
+
+  wayland-chat:
+    name: Chat su Wayland
+    description: Le app Electron più usate, già impostate per Wayland (niente sfocature)
+    kind: workaround
+    icon: im-user
+    items:
+      - {id: dev.vencord.Vesktop, name: Vesktop, note: Wayland}
+      - {id: org.signal.Signal, name: Signal, note: Wayland}
+      - {id: com.slack.Slack, name: Slack, note: Wayland}
+      - {id: im.riot.Riot, name: Element, note: Wayland}
+
+  office:
+    name: Ufficio completo
+    description: Documenti, PDF, note e posta
+    kind: set
+    icon: applications-office
+    items:
+      - {id: org.libreoffice.LibreOffice, name: LibreOffice}
+      - {id: org.kde.okular, name: Okular}
+      - {id: md.obsidian.Obsidian, name: Obsidian, note: Wayland}
+      - {id: org.mozilla.Thunderbird, name: Thunderbird}
+
+  cli-essentials:
+    name: Terminale moderno
+    description: Gli strumenti da riga di comando più comodi, da Homebrew
+    kind: set
+    icon: utilities-terminal
+    items:
+      - {gem: brew, id: ripgrep, name: ripgrep}
+      - {gem: brew, id: fd, name: fd}
+      - {gem: brew, id: bat, name: bat}
+      - {gem: brew, id: eza, name: eza}
+      - {gem: brew, id: fzf, name: fzf}
+      - {gem: brew, id: zoxide, name: zoxide}
+      - {gem: brew, id: lazygit, name: lazygit}
+
+  plasma-glass:
+    name: Plasma Glass
+    description: Il look Glass di Plasma compilato da sorgente con ScramJet
+    kind: scramjet
+    status: in lavorazione
+    icon: preferences-desktop-theme-global
+    items:
+      - {gem: scramjet, id: breeze-ng, name: breeze-ng}
+      - {gem: scramjet, id: glass, name: Glass}
+      - {gem: scramjet, id: glance, name: Glance}

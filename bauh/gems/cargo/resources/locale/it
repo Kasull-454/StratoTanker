@@ -1,0 +1,17 @@
+gem.cargo.label=Cargo
+gem.cargo.info=Programmi Rust pubblicati su crates.io e installati con 'cargo install' (vengono compilati durante l'installazione)
+gem.cargo.type.cargo.label=Cargo
+cargo.compiling=Compilazione di {} (può richiedere diversi minuti)
+cargo.install.no_linker=Per compilare il programma Rust serve un linker C, ma non è stato trovato. Su un sistema a immagine, installa 'gcc' in un toolbox/distrobox o aggiungilo con rpm-ostree.
+cargo.source.registry=crates.io
+cargo.source.git=repository git
+cargo.source.path=cartella locale
+cargo.info.name=nome
+cargo.info.description=descrizione
+cargo.info.version=versione
+cargo.info.latest_version=ultima versione
+cargo.info.programs=programmi
+cargo.info.homepage=sito
+cargo.info.repository=repository
+cargo.info.downloads=download
+cargo.info.source=fonte

@@ -1,0 +1,12 @@
+gem.brew.label=Homebrew
+gem.brew.info=Formule installate con Homebrew (https://brew.sh)
+gem.brew.type.brew_formula.label=Homebrew
+brew.info.name=nome
+brew.info.kind=tipo
+brew.info.description=descrizione
+brew.info.version=versione
+brew.info.latest_version=ultima versione
+brew.info.homepage=sito
+brew.info.license=licenza
+brew.info.tap=tap
+brew.info.pinned=bloccato
