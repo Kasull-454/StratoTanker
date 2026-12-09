@@ -1,5 +1,5 @@
 # Snapshot of the main branch: a pushed commit (the spec cannot name the commit it is in, so it names the one before)
-%global commit      ccbf34914af1106206618ef610c484018cb8a595
+%global commit      4e957345abf079c7969f9adc97c78e601bd38888
 %global shortcommit %{sub %{commit} 1 8}
 %global snapdate    20261209
 
@@ -81,5 +81,5 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/icons/hicolor/scalable/apps/stratotanker.svg
 
 %changelog
-* Wed Dec 09 2026 Omar - 0.10.7-0.1.20261209gitccbf3491
+* Wed Dec 09 2026 Omar - 0.10.7-0.1.20261209git4e957345
 - First package: snapshot of the main branch
