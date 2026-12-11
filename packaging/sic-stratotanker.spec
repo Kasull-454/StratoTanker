@@ -12,8 +12,8 @@ Summary:        Kirigami application manager for Fedora atomic desktops
 Provides:       stratotanker = %{version}-%{release}
 
 License:        Zlib
-URL:            https://github.com/Kasull-454/StratoTanker
-Source0:        %{url}/archive/%{commit}/StratoTanker-%{shortcommit}.tar.gz
+URL:            https://github.com/Kasull-454/sic-stratotanker
+Source0:        %{url}/archive/%{commit}/%{name}-%{shortcommit}.tar.gz
 
 BuildArch:      noarch
 
@@ -49,7 +49,7 @@ programs, KDE Store content and ScramJet recipes, and updates the system image
 with ujust. A tray icon checks for updates and notifies them.
 
 %prep
-%autosetup -n StratoTanker-%{commit}
+%autosetup -n %{name}-%{commit}
 
 %generate_buildrequires
 %pyproject_buildrequires
@@ -86,6 +86,7 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %changelog
 * Fri Dec 11 2026 Omar - 0.10.7-0.2.20261209git4e957345
 - Package renamed sic-stratotanker (the program stays stratotanker)
+- Repository renamed Kasull-454/sic-stratotanker
 
 * Wed Dec 09 2026 Omar - 0.10.7-0.1.20261209git4e957345
 - First package: snapshot of the main branch

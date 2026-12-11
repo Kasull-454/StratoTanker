@@ -36,7 +36,7 @@ stratotanker = "bauh.view.kirigami.app:main"
 stratotanker-tray = "bauh.view.kirigami.tray:main"
 
 [project.urls]
-Repository = "https://github.com/Kasull-454/StratoTanker"
+Repository = "https://github.com/Kasull-454/sic-stratotanker"
 Upstream = "https://github.com/vinifmor/bauh"
 
 [tool.setuptools]
