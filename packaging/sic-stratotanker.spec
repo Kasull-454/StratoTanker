@@ -3,10 +3,13 @@
 %global shortcommit %{sub %{commit} 1 8}
 %global snapdate    20261209
 
-Name:           stratotanker
+Name:           sic-stratotanker
 Version:        0.10.7
-Release:        0.1.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        Kirigami application manager for Fedora atomic desktops
+
+# the program and its commands keep the name StratoTanker
+Provides:       stratotanker = %{version}-%{release}
 
 License:        Zlib
 URL:            https://github.com/Kasull-454/StratoTanker
@@ -81,5 +84,8 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/icons/hicolor/scalable/apps/stratotanker.svg
 
 %changelog
+* Fri Dec 11 2026 Omar - 0.10.7-0.2.20261209git4e957345
+- Package renamed sic-stratotanker (the program stays stratotanker)
+
 * Wed Dec 09 2026 Omar - 0.10.7-0.1.20261209git4e957345
 - First package: snapshot of the main branch
